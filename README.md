@@ -1,5 +1,12 @@
 # 🛡️ SafeLine WAF — Type-1 Hypervisor Security Platform
 
+[![GitHub](https://img.shields.io/badge/GitHub-Nihar2520-181717?logo=github)](https://github.com/Nihar2520/Safeline-WAF-Hypervisor)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Ubuntu%2022.04-E95420?logo=ubuntu)](https://ubuntu.com)
+[![WAF](https://img.shields.io/badge/WAF-ModSecurity%20v3-red)](https://github.com/SpiderLabs/ModSecurity)
+[![CRS](https://img.shields.io/badge/OWASP%20CRS-v3.3.5-orange)](https://owasp.org/www-project-modsecurity-core-rule-set/)
+[![Hypervisor](https://img.shields.io/badge/Hypervisor-KVM%2FQEMU-00ADEF?logo=linux)](https://www.linux-kvm.org)
+
 > A production-ready Web Application Firewall running as a dedicated security domain inside a KVM/QEMU bare-metal hypervisor. Blocks SQL injection, XSS, command injection, path traversal, and DoS/DDoS attacks.
 
 ---
@@ -73,7 +80,7 @@ Internet → Physical NIC → WAF VM (NGINX + ModSecurity) → Backend App
 ## Project Structure
 
 ```
-hypervisor-waf-project/
+Safeline-WAF-Hypervisor/
 ├── configs/
 │   ├── nginx/
 │   │   └── waf-nginx.conf          # NGINX reverse proxy + rate limiting
@@ -101,10 +108,10 @@ hypervisor-waf-project/
 
 ```bash
 # On a fresh Ubuntu Server 22.04 machine
-https://github.com/Nihar2520/Safeline-WAF-Hypervisor.git
-cd hypervisor-waf
+git clone https://github.com/Nihar2520/Safeline-WAF-Hypervisor.git
+cd Safeline-WAF-Hypervisor
 
-sudo bash Safeline-WAF-Hypervisor.git/setup-hypervisor.sh
+sudo bash scripts/hypervisor/setup-hypervisor.sh
 ```
 
 > ⚠️ Requires a physical machine with Intel VT-x or AMD-V enabled in BIOS.
@@ -363,3 +370,24 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 > **Tip:** Run `bash scripts/waf/test-waf.sh` after every config change to make sure you haven't accidentally broken the WAF or introduced false positives.
+
+---
+
+## Contributing
+
+Pull requests are welcome! If you find a bug or want to add a new WAF rule or feature:
+
+1. Fork the repo
+2. Create a branch: `git checkout -b feature/your-feature-name`
+3. Commit your changes: `git commit -m "Add: your feature"`
+4. Push and open a Pull Request
+
+Please run `bash scripts/waf/test-waf.sh` before submitting to make sure nothing is broken.
+
+---
+
+## Author
+
+**Nihar** — [@Nihar2520](https://github.com/Nihar2520)
+
+> ⭐ If this project helped you, consider starring the repo!
