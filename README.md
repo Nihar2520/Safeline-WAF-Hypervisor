@@ -101,10 +101,10 @@ hypervisor-waf-project/
 
 ```bash
 # On a fresh Ubuntu Server 22.04 machine
-git clone https://github.com/yourorg/hypervisor-waf.git
+https://github.com/Nihar2520/Safeline-WAF-Hypervisor.git
 cd hypervisor-waf
 
-sudo bash scripts/hypervisor/setup-hypervisor.sh
+sudo bash Safeline-WAF-Hypervisor.git/setup-hypervisor.sh
 ```
 
 > ⚠️ Requires a physical machine with Intel VT-x or AMD-V enabled in BIOS.
